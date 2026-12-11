@@ -1,0 +1,35 @@
+{
+ "snapshots": [
+  {
+   "date": "2026-12-11",
+   "account": "ebc-facebook",
+   "followers": 1,
+   "by": "seen on the public page"
+  },
+  {
+   "date": "2026-12-11",
+   "account": "ebc-instagram",
+   "followers": 1,
+   "by": "seen on the public page"
+  },
+  {
+   "date": "2026-12-11",
+   "account": "ebc-youtube",
+   "videos": 0,
+   "by": "auto"
+  },
+  {
+   "date": "2026-12-11",
+   "account": "straya-instagram",
+   "followers": 0,
+   "by": "seen on the public page"
+  },
+  {
+   "date": "2026-12-11",
+   "account": "straya-youtube",
+   "videos": 0,
+   "by": "auto"
+  }
+ ],
+ "checked": "2026-12-11T12:54:03+00:00"
+}

@@ -1,0 +1,54 @@
+{
+ "brands": [
+  {
+   "id": "ebc",
+   "name": "Explained By CEO",
+   "badge": "assets/ebc.png"
+  },
+  {
+   "id": "straya",
+   "name": "Straya In Depth",
+   "badge": "assets/straya.png"
+  }
+ ],
+ "accounts": [
+  {
+   "id": "ebc-youtube",
+   "brand": "ebc",
+   "platform": "youtube",
+   "handle": "explainedbyceo",
+   "channelId": "UCojr4lcW1Y3MvgVqlNj543A"
+  },
+  {
+   "id": "ebc-facebook",
+   "brand": "ebc",
+   "platform": "facebook",
+   "handle": "explainedbyceo"
+  },
+  {
+   "id": "ebc-instagram",
+   "brand": "ebc",
+   "platform": "instagram",
+   "handle": "explainedbyceo"
+  },
+  {
+   "id": "straya-youtube",
+   "brand": "straya",
+   "platform": "youtube",
+   "handle": "australiaindepth",
+   "channelId": "UCJTmZvYaVklxy11MApjJ3XQ"
+  },
+  {
+   "id": "straya-facebook",
+   "brand": "straya",
+   "platform": "facebook",
+   "handle": "australiaindepth"
+  },
+  {
+   "id": "straya-instagram",
+   "brand": "straya",
+   "platform": "instagram",
+   "handle": "australiaindepth"
+  }
+ ]
+}

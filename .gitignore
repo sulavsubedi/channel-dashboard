@@ -1,0 +1,5 @@
+keys.env
+data/board.json
+data/*.tmp
+media/
+__pycache__/
