@@ -29,7 +29,19 @@
    "account": "straya-youtube",
    "videos": 0,
    "by": "auto"
+  },
+  {
+   "date": "2026-12-12",
+   "account": "ebc-youtube",
+   "videos": 0,
+   "by": "auto"
+  },
+  {
+   "date": "2026-12-12",
+   "account": "straya-youtube",
+   "videos": 1,
+   "by": "auto"
   }
  ],
- "checked": "2026-12-11T13:01:55+00:00"
+ "checked": "2026-12-12T10:35:44+00:00"
 }
